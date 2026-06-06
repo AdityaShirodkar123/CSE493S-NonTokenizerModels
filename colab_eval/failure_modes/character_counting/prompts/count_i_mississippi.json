@@ -1,0 +1,1 @@
+{"name": "count_i_mississippi", "sub_type": "count_char", "query": "How many times does the letter \"i\" appear in the word \"mississippi\"?", "expected": "4"}

@@ -1,0 +1,1 @@
+{"name": "count_a_banana", "sub_type": "count_char", "query": "How many times does the letter \"a\" appear in the word \"banana\"?", "expected": "3"}

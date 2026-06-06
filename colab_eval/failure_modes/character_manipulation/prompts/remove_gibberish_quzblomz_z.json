@@ -1,0 +1,1 @@
+{"name": "remove_gibberish_quzblomz_z", "sub_type": "remove", "query": "Remove the character \"z\" from the word \"quzblomz\".", "expected": "qublom"}

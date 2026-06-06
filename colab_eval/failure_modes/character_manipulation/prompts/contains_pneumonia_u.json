@@ -1,0 +1,1 @@
+{"name": "contains_pneumonia_u", "sub_type": "contains", "query": "Does the word \"pneumonia\" contain the character \"u\"? Answer Yes or No.", "expected": "Yes"}

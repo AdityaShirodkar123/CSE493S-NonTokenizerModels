@@ -1,0 +1,6 @@
+{
+  "name": "struct_json_product_catalog",
+  "sub_type": "json_generation",
+  "query": "Please output JSON code.\n\nTask: Create a product catalog entry for an electronics item.\n\nFeature Requirements:\n1. Top-level field 'id' is an integer.\n2. Field 'name' is a string.\n3. Field 'price' is a number.\n4. Field 'specs' is an object with 'weight' (string) and 'dimensions' (string).\n5. Field 'tags' is a list of at least two strings.\n6. Field 'in_stock' is a boolean.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+  "expected": "[\"id\", \"name\", \"price\", \"specs.weight\", \"specs.dimensions\", \"tags\", \"in_stock\"]"
+}

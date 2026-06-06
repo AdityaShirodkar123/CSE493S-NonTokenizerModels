@@ -1,0 +1,6 @@
+{
+  "name": "struct_json_weather",
+  "sub_type": "json_generation",
+  "query": "Please output JSON code.\n\nTask: Represent a weather API response for a city.\n\nFeature Requirements:\n1. Top-level field 'city' is a string.\n2. Field 'temperature' is an object with 'current' (number), 'min' (number), and 'max' (number).\n3. Field 'conditions' is a string (e.g., 'Sunny', 'Cloudy').\n4. Field 'humidity' is an integer between 0 and 100.\n5. Field 'forecast' is a list of exactly three objects, each with 'day' (string) and 'high' (number).\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+  "expected": "[\"city\", \"temperature.current\", \"temperature.min\", \"temperature.max\", \"conditions\", \"humidity\", \"forecast[0].day\", \"forecast[0].high\"]"
+}

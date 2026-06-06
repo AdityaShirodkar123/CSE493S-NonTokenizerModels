@@ -1,0 +1,1 @@
+{"name": "count_t_tournament", "sub_type": "count_char", "query": "How many times does the letter \"t\" appear in the word \"tournament\"?", "expected": "2"}

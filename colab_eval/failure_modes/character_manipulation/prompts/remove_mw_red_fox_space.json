@@ -1,0 +1,1 @@
+{"name": "remove_mw_red_fox_space", "sub_type": "remove", "query": "Remove the character \" \" (space) from the phrase \"red fox\".", "expected": "redfox"}

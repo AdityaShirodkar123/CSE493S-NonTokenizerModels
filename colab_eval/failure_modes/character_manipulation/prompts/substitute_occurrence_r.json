@@ -1,0 +1,1 @@
+{"name": "substitute_occurrence_r", "sub_type": "substitute", "query": "Replace the letter \"r\" in the word \"occurrence\" with the letter \"k\".", "expected": "occukkence"}

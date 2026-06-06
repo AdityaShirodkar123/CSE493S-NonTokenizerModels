@@ -1,0 +1,6 @@
+{
+  "name": "struct_md_schedule",
+  "sub_type": "markdown_table",
+  "query": "Please output Markdown.\n\nTask: Create a weekly meeting schedule table.\n\nFeature Requirements:\n1. Columns: Day, Time, Topic, Attendees.\n2. At least three rows of data.\n3. Include a proper Markdown separator row after the header.\n4. Time values use HH:MM format.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+  "expected": "[\"Day\", \"Time\", \"Topic\", \"Attendees\"]"
+}

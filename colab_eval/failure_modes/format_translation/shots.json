@@ -1,0 +1,98 @@
+{
+  "yaml_to_json": {
+    "shots": [
+      {
+        "q": "Please convert the following YAML to JSON.\n\nInput:\n<code>\nname: Alice\nage: 30\nactive: true\n</code>\n\nFeature Requirements:\n1. Output is a valid JSON object.\n2. All YAML keys appear as JSON keys.\n3. Data types are preserved.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\n{\"name\": \"Alice\", \"age\": 30, \"active\": true}\n<|END_CODE|>"
+      },
+      {
+        "q": "Please convert the following YAML to JSON.\n\nInput:\n<code>\nhost: localhost\nport: 5432\ndatabase: mydb\n</code>\n\nFeature Requirements:\n1. Output is a valid JSON object.\n2. port is an integer.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\n{\"host\": \"localhost\", \"port\": 5432, \"database\": \"mydb\"}\n<|END_CODE|>"
+      }
+    ]
+  },
+  "json_to_xml": {
+    "shots": [
+      {
+        "q": "Please convert the following JSON to XML.\n\nInput:\n<code>\n{\"name\": \"Alice\", \"age\": 30}\n</code>\n\nFeature Requirements:\n1. Root element is <record>.\n2. Each JSON key becomes a child element.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\n<record>\n  <name>Alice</name>\n  <age>30</age>\n</record>\n<|END_CODE|>"
+      },
+      {
+        "q": "Please convert the following JSON to XML.\n\nInput:\n<code>\n{\"product\": \"Laptop\", \"price\": 999, \"currency\": \"USD\"}\n</code>\n\nFeature Requirements:\n1. Root element is <item>.\n2. Each JSON key becomes a child element.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\n<item>\n  <product>Laptop</product>\n  <price>999</price>\n  <currency>USD</currency>\n</item>\n<|END_CODE|>"
+      }
+    ]
+  },
+  "csv_to_yaml": {
+    "shots": [
+      {
+        "q": "Please convert the following CSV to YAML.\n\nInput:\n<code>\nname,age\nAlice,30\nBob,25\n</code>\n\nFeature Requirements:\n1. Output is a YAML list of mappings.\n2. Each CSV row (after header) becomes one YAML mapping.\n3. age values are integers.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\n- name: Alice\n  age: 30\n- name: Bob\n  age: 25\n<|END_CODE|>"
+      },
+      {
+        "q": "Please convert the following CSV to YAML.\n\nInput:\n<code>\ncity,country\nParis,France\nTokyo,Japan\n</code>\n\nFeature Requirements:\n1. Output is a YAML list of mappings.\n2. Each CSV row becomes one YAML mapping.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\n- city: Paris\n  country: France\n- city: Tokyo\n  country: Japan\n<|END_CODE|>"
+      }
+    ]
+  },
+  "yaml_to_xml": {
+    "shots": [
+      {
+        "q": "Please convert the following YAML to XML.\n\nInput:\n<code>\nname: Alice\nage: 30\n</code>\n\nFeature Requirements:\n1. Root element is <record>.\n2. Each YAML key becomes a child element.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\n<record>\n  <name>Alice</name>\n  <age>30</age>\n</record>\n<|END_CODE|>"
+      },
+      {
+        "q": "Please convert the following YAML to XML.\n\nInput:\n<code>\nproduct: Laptop\nprice: 999\ncurrency: USD\n</code>\n\nFeature Requirements:\n1. Root element is <item>.\n2. Each YAML key becomes a child element.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\n<item>\n  <product>Laptop</product>\n  <price>999</price>\n  <currency>USD</currency>\n</item>\n<|END_CODE|>"
+      }
+    ]
+  },
+  "text_to_toml": {
+    "shots": [
+      {
+        "q": "Generate a TOML document for a user profile:\n- Under [user]: name = \"Alice\", age = 30\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\n[user]\nname = \"Alice\"\nage = 30\n<|END_CODE|>"
+      },
+      {
+        "q": "Generate a TOML document for a server config:\n- Under [server]: host = \"localhost\", port = 8080\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\n[server]\nhost = \"localhost\"\nport = 8080\n<|END_CODE|>"
+      }
+    ]
+  },
+  "text_to_mermaid": {
+    "shots": [
+      {
+        "q": "Generate a Mermaid flowchart with two nodes: Start and End, connected by an arrow. Use top-down direction.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\ngraph TD\n    A[Start] --> B[End]\n<|END_CODE|>"
+      },
+      {
+        "q": "Generate a Mermaid sequence diagram: Client sends a request to Server, Server responds with a result.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\nsequenceDiagram\n    Client->>Server: Request\n    Server-->>Client: Result\n<|END_CODE|>"
+      }
+    ]
+  },
+  "text_to_svg": {
+    "shots": [
+      {
+        "q": "Generate an SVG (100x100 pixels) with a single blue circle centered at (50, 50) with radius 40.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\n<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100\" height=\"100\">\n  <circle cx=\"50\" cy=\"50\" r=\"40\" fill=\"blue\"/>\n</svg>\n<|END_CODE|>"
+      },
+      {
+        "q": "Generate an SVG (200x100 pixels) with a red rectangle at x=10, y=10, width=80, height=60.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\n<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"100\">\n  <rect x=\"10\" y=\"10\" width=\"80\" height=\"60\" fill=\"red\"/>\n</svg>\n<|END_CODE|>"
+      }
+    ]
+  },
+  "matplotlib_to_tikz": {
+    "shots": [
+      {
+        "q": "Convert the following Matplotlib code to TikZ.\n\nInput:\n<code>\nimport matplotlib.pyplot as plt\nplt.plot([1, 2], [1, 2])\nplt.xlabel('x')\nplt.ylabel('y')\nplt.show()\n</code>\n\nFeature Requirements:\n1. Use a tikzpicture environment with pgfplots axis.\n2. Preserve axis labels.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\n\\begin{tikzpicture}\n\\begin{axis}[xlabel={x}, ylabel={y}]\n\\addplot coordinates {(1,1) (2,2)};\n\\end{axis}\n\\end{tikzpicture}\n<|END_CODE|>"
+      },
+      {
+        "q": "Convert the following Matplotlib code to TikZ.\n\nInput:\n<code>\nimport matplotlib.pyplot as plt\nplt.bar(['A', 'B'], [5, 10])\nplt.title('Simple Bar')\nplt.show()\n</code>\n\nFeature Requirements:\n1. Use a tikzpicture environment with pgfplots axis.\n2. Use ybar style. Preserve title.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\n\\begin{tikzpicture}\n\\begin{axis}[ybar, title={Simple Bar}]\n\\addplot coordinates {(0,5) (1,10)};\n\\end{axis}\n\\end{tikzpicture}\n<|END_CODE|>"
+      }
+    ]
+  }
+}

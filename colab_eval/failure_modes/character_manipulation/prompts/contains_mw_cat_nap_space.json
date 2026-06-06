@@ -1,0 +1,1 @@
+{"name": "contains_mw_cat_nap_space", "sub_type": "contains", "query": "Does the phrase \"cat nap\" contain the character \" \" (a space)? Answer Yes or No.", "expected": "Yes"}

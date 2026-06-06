@@ -1,0 +1,1 @@
+{"name": "count_o_voodoo", "sub_type": "count_char", "query": "How many times does the letter \"o\" appear in the word \"voodoo\"?", "expected": "4"}

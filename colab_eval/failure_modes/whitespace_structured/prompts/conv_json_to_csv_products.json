@@ -1,0 +1,6 @@
+{
+  "name": "conv_json_to_csv_products",
+  "sub_type": "json_to_csv",
+  "query": "Please convert the following JSON to CSV.\n\nInput:\n<code>\n[{\"product\": \"Laptop\", \"price\": 999, \"stock\": 15, \"category\": \"Electronics\"}, {\"product\": \"Desk Chair\", \"price\": 349, \"stock\": 8, \"category\": \"Furniture\"}, {\"product\": \"Coffee Mug\", \"price\": 12, \"stock\": 100, \"category\": \"Kitchen\"}]\n</code>\n\nFeature Requirements:\n1. Header row must contain exactly: product, price, stock, category\n2. Each JSON object becomes one CSV row.\n3. Values are comma-separated.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+  "expected": "[\"product\", \"price\", \"stock\", \"category\"]"
+}

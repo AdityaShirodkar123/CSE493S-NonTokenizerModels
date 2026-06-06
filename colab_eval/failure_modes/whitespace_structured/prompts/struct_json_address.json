@@ -1,0 +1,6 @@
+{
+  "name": "struct_json_student",
+  "sub_type": "json_generation",
+  "query": "Please output JSON code.\n\nTask: Create a student academic record.\n\nFeature Requirements:\n1. Top-level field 'student_id' is a string.\n2. Field 'name' is a string.\n3. Field 'gpa' is a number between 0.0 and 4.0.\n4. Field 'courses' is a list of at least two objects, each with 'code' (string) and 'grade' (string).\n5. Field 'graduation_year' is an integer.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+  "expected": "[\"student_id\", \"name\", \"gpa\", \"courses[0].code\", \"courses[0].grade\", \"graduation_year\"]"
+}

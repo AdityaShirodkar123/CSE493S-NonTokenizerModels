@@ -1,0 +1,6 @@
+{
+  "name": "conv_csv_to_json_employees",
+  "sub_type": "csv_to_json",
+  "query": "Please convert the following CSV to JSON.\n\nInput:\n<code>\nemployee_id,name,department,salary\nE001,Alice Johnson,Engineering,95000\nE002,Bob Smith,Design,82000\nE003,Carol Lee,Management,110000\n</code>\n\nFeature Requirements:\n1. Output is a JSON array of objects.\n2. Each object has fields: employee_id, name, department, salary.\n3. salary values are integers (not strings).\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+  "expected": "[\"[0].employee_id\", \"[0].name\", \"[0].department\", \"[0].salary\"]"
+}

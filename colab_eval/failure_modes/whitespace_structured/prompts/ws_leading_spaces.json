@@ -1,0 +1,1 @@
+{"name": "ws_leading_spaces", "sub_type": "whitespace", "query": "   What is 47 + 83?", "clean_query": "What is 47 + 83?", "expected": "130"}

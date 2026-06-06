@@ -1,0 +1,1 @@
+{"name": "count_r_strawberry", "sub_type": "count_char", "query": "How many times does the letter \"r\" appear in the word \"strawberry\"?", "expected": "3"}

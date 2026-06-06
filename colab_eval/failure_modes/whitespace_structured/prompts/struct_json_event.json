@@ -1,0 +1,6 @@
+{
+  "name": "struct_json_travel",
+  "sub_type": "json_generation",
+  "query": "Please output JSON code.\n\nTask: Represent a two-day city travel itinerary.\n\nFeature Requirements:\n1. Top-level field 'destination' is a string.\n2. Field 'days' is a list of exactly two objects.\n3. Each object in 'days' has 'day' (integer) and 'activities' (list of strings).\n4. Field 'days[0].activities' contains at least two items.\n5. Field 'hotel' is a string.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+  "expected": "[\"destination\", \"days[0].day\", \"days[0].activities\", \"days[1].day\", \"hotel\"]"
+}

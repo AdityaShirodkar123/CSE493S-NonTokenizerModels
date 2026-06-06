@@ -1,0 +1,6 @@
+{
+  "name": "struct_xml_library",
+  "sub_type": "xml_generation",
+  "query": "Please output XML code.\n\nTask: Create a library catalog XML document with two books.\n\nFeature Requirements:\n1. Root element is <library>.\n2. Contains exactly two <book> child elements.\n3. Each <book> element has an 'id' attribute.\n4. Each <book> has child elements: <title>, <author>, <year>.\n5. Include an XML declaration (<?xml version=\"1.0\"?>) at the top.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+  "expected": "[\"library\", \"book\", \"title\", \"author\", \"year\"]"
+}

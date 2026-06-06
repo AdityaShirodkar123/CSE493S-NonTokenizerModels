@@ -1,0 +1,1 @@
+{"name": "ws_extra_internal_spaces", "sub_type": "whitespace", "query": "What  is  56  +  78?", "clean_query": "What is 56 + 78?", "expected": "134"}

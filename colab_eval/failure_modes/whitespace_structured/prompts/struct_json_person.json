@@ -1,0 +1,6 @@
+{
+  "name": "struct_json_article",
+  "sub_type": "json_generation",
+  "query": "Please output JSON code.\n\nTask: Summarize metadata for a fictional scientific article.\n\nFeature Requirements:\n1. Top-level field 'title' is a string.\n2. Field 'authors' is a list of exactly two objects, each with 'name' (string) and 'affiliation' (string).\n3. Field 'year' is an integer.\n4. Field 'keywords' is a list of at least three strings.\n5. Field 'abstract' is a string of at least one sentence.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+  "expected": "[\"title\", \"authors[0].name\", \"authors[0].affiliation\", \"year\", \"keywords\", \"abstract\"]"
+}

@@ -1,0 +1,1 @@
+{"name": "substitute_necessary_e", "sub_type": "substitute", "query": "Replace the letter \"e\" in the word \"necessary\" with the letter \"a\".", "expected": "nacassary"}

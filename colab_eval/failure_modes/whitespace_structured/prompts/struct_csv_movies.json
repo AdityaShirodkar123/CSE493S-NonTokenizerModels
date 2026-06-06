@@ -1,0 +1,6 @@
+{
+  "name": "struct_yaml_ci_pipeline",
+  "sub_type": "yaml_generation",
+  "query": "Please output YAML code.\n\nTask: Define a minimal CI/CD pipeline configuration.\n\nFeature Requirements:\n1. Top-level key 'name' is a string.\n2. Key 'stages' is a list of at least two strings (e.g., 'build', 'test').\n3. Key 'build' is a mapping with 'image' (string) and 'script' (list of strings).\n4. Key 'test' is a mapping with 'script' (list of strings).\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+  "expected": "[\"name\", \"stages\", \"build\", \"test\"]"
+}

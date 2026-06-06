@@ -1,0 +1,1 @@
+{"name": "count_p_hippopotamus", "sub_type": "count_char", "query": "How many times does the letter \"p\" appear in the word \"hippopotamus\"?", "expected": "3"}

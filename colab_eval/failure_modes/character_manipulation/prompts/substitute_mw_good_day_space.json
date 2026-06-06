@@ -1,0 +1,1 @@
+{"name": "substitute_mw_good_day_space", "sub_type": "substitute", "query": "Replace the character \" \" (space) in the phrase \"good day\" with the character \"_\".", "expected": "good_day"}

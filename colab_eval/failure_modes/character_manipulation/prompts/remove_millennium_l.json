@@ -1,0 +1,1 @@
+{"name": "remove_millennium_l", "sub_type": "remove", "query": "Remove the character \"l\" from the word \"millennium\".", "expected": "mienium"}

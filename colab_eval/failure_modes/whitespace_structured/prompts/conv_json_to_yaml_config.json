@@ -1,0 +1,6 @@
+{
+  "name": "conv_json_to_yaml_config",
+  "sub_type": "json_to_yaml",
+  "query": "Please convert the following JSON to YAML.\n\nInput:\n<code>\n{\"server\": {\"host\": \"localhost\", \"port\": 8080, \"ssl\": false}, \"logging\": {\"level\": \"info\", \"file\": \"app.log\"}, \"max_connections\": 100}\n</code>\n\nFeature Requirements:\n1. All keys from the JSON appear in the YAML output.\n2. Nested structure 'server' is preserved with keys host, port, ssl.\n3. Nested structure 'logging' is preserved with keys level, file.\n4. 'port' and 'max_connections' are integers (no quotes).\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+  "expected": "[\"server.host\", \"server.port\", \"server.ssl\", \"logging.level\", \"logging.file\", \"max_connections\"]"
+}

@@ -1,0 +1,1 @@
+{"name": "vowels_strength", "sub_type": "vowel_count", "query": "How many vowels (a, e, i, o, u) are in the word \"strength\"?", "expected": "1"}

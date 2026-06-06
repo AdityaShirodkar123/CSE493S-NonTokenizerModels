@@ -1,0 +1,1 @@
+{"name": "remove_pneumonia_p", "sub_type": "remove", "query": "Remove the character \"p\" from the word \"pneumonia\".", "expected": "neumonia"}

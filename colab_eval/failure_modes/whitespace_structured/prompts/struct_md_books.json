@@ -1,0 +1,6 @@
+{
+  "name": "struct_md_languages",
+  "sub_type": "markdown_table",
+  "query": "Please output Markdown.\n\nTask: Create a comparison table of three programming languages.\n\nFeature Requirements:\n1. Columns: Language, Paradigm, Typing, Primary Use.\n2. Exactly three rows of data.\n3. Include a separator row (|---|...) after the header.\n4. Every cell is non-empty.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+  "expected": "[\"Language\", \"Paradigm\", \"Typing\", \"Primary Use\"]"
+}

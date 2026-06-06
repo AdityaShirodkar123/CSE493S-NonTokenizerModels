@@ -1,0 +1,1 @@
+{"name": "contains_psychology_c", "sub_type": "contains", "query": "Does the word \"psychology\" contain the character \"c\"? Answer Yes or No.", "expected": "Yes"}

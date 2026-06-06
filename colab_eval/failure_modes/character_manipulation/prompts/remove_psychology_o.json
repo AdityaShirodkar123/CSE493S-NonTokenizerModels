@@ -1,0 +1,1 @@
+{"name": "remove_psychology_o", "sub_type": "remove", "query": "Remove the character \"o\" from the word \"psychology\".", "expected": "psychlgy"}

@@ -1,0 +1,1 @@
+{"name": "ws_mixed_whitespace", "sub_type": "whitespace", "query": "  What  is\t34 +\n97?  ", "clean_query": "What is 34 + 97?", "expected": "131"}

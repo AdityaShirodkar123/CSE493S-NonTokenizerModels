@@ -1,0 +1,6 @@
+{
+  "name": "conv_csv_to_json_books",
+  "sub_type": "csv_to_json",
+  "query": "Please convert the following CSV to JSON.\n\nInput:\n<code>\ntitle,author,year,genre\nDune,Frank Herbert,1965,Science Fiction\n1984,George Orwell,1949,Dystopian\nFoundation,Isaac Asimov,1951,Science Fiction\n</code>\n\nFeature Requirements:\n1. Output is a JSON array of objects.\n2. Each object has fields: title, author, year, genre.\n3. year values are integers (not strings).\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+  "expected": "[\"[0].title\", \"[0].author\", \"[0].year\", \"[0].genre\"]"
+}

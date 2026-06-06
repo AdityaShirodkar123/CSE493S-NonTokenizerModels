@@ -1,0 +1,1 @@
+{"name": "remove_mw_cat_nap_a", "sub_type": "remove", "query": "Remove the character \"a\" from the phrase \"cat nap\".", "expected": "ct np"}

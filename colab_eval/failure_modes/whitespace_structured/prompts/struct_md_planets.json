@@ -1,0 +1,6 @@
+{
+  "name": "struct_xml_person",
+  "sub_type": "xml_generation",
+  "query": "Please output XML code.\n\nTask: Represent a person's profile in XML.\n\nFeature Requirements:\n1. Root element is <person>.\n2. Child element <name> contains <first> and <last>.\n3. Child element <contact> contains <email> and <phone>.\n4. Child element <address> contains <city> and <country>.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+  "expected": "[\"person\", \"first\", \"last\", \"email\", \"phone\", \"city\", \"country\"]"
+}

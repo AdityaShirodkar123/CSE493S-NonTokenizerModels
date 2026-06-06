@@ -1,0 +1,6 @@
+{
+  "name": "struct_yaml_app_config",
+  "sub_type": "yaml_generation",
+  "query": "Please output YAML code.\n\nTask: Create a configuration file for a web application.\n\nFeature Requirements:\n1. Key 'app' has nested keys 'name' (string) and 'version' (string).\n2. Key 'database' has nested keys 'host' (string), 'port' (integer), and 'name' (string).\n3. Key 'features' is a list of at least two strings.\n4. Key 'debug' is a boolean.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+  "expected": "[\"app\", \"database.host\", \"database.port\", \"features\", \"debug\"]"
+}

@@ -1,0 +1,1 @@
+{"name": "contains_strength_h", "sub_type": "contains", "query": "Does the word \"strength\" contain the character \"h\"? Answer Yes or No.", "expected": "Yes"}

@@ -1,0 +1,42 @@
+{
+  "spelling": {
+    "shots": [
+      {"q": "What are the characters that make up the word \"rain\", separated by hyphens?", "a": "r-a-i-n"},
+      {"q": "What are the characters that make up the word \"trumpet\", separated by hyphens?", "a": "t-r-u-m-p-e-t"},
+      {"q": "What are the characters that make up the word \"apple\", separated by hyphens?", "a": "a-p-p-l-e"},
+      {"q": "What are the characters that make up the word \"ocean\", separated by hyphens?", "a": "o-c-e-a-n"}
+    ]
+  },
+  "spelling_inverse": {
+    "shots": [
+      {"q": "Combine these characters into one word: \"p-i-a-n-o\".", "a": "piano"},
+      {"q": "Combine these characters into one word: \"c-h-a-i-r\".", "a": "chair"},
+      {"q": "Combine these characters into one word: \"m-u-s-i-c\".", "a": "music"},
+      {"q": "Combine these characters into one word: \"r-i-v-e-r\".", "a": "river"}
+    ]
+  },
+  "contains": {
+    "shots": [
+      {"q": "Does the word \"giraffe\" contain the character \"f\"? Answer Yes or No.", "a": "Yes"},
+      {"q": "Does the word \"giraffe\" contain the character \"z\"? Answer Yes or No.", "a": "No"},
+      {"q": "Does the word \"bicycle\" contain the character \"y\"? Answer Yes or No.", "a": "Yes"},
+      {"q": "Does the word \"bicycle\" contain the character \"q\"? Answer Yes or No.", "a": "No"}
+    ]
+  },
+  "remove": {
+    "shots": [
+      {"q": "Remove the character \"a\" from the word \"salty\".", "a": "slty"},
+      {"q": "Remove the character \"e\" from the word \"tiger\".", "a": "tigr"},
+      {"q": "Remove the character \"o\" from the word \"floor\".", "a": "flr"},
+      {"q": "Remove the character \"i\" from the word \"violin\".", "a": "voln"}
+    ]
+  },
+  "substitute": {
+    "shots": [
+      {"q": "Replace the letter \"a\" in the word \"rain\" with the letter \"u\".", "a": "ruin"},
+      {"q": "Replace the letter \"t\" in the word \"cats\" with the letter \"r\".", "a": "cars"},
+      {"q": "Replace the letter \"i\" in the word \"film\" with the letter \"o\".", "a": "folm"},
+      {"q": "Replace the letter \"e\" in the word \"hero\" with the letter \"a\".", "a": "haro"}
+    ]
+  }
+}

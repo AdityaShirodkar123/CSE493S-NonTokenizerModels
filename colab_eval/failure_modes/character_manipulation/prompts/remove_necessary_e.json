@@ -1,0 +1,1 @@
+{"name": "remove_necessary_e", "sub_type": "remove", "query": "Remove the character \"e\" from the word \"necessary\".", "expected": "ncssary"}

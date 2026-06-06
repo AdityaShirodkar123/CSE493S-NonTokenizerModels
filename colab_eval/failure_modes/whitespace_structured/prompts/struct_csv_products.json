@@ -1,0 +1,6 @@
+{
+  "name": "struct_csv_employees",
+  "sub_type": "csv_generation",
+  "query": "Please output CSV code.\n\nTask: Create an employee table for a small software team.\n\nFeature Requirements:\n1. Header row must contain exactly: employee_id, name, department, salary\n2. Include exactly three rows.\n3. department values are one of: Engineering, Design, Management.\n4. salary values are integers.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+  "expected": "[\"employee_id\", \"name\", \"department\", \"salary\"]"
+}

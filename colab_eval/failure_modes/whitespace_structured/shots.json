@@ -1,0 +1,146 @@
+{
+  "whitespace": {
+    "shots": [
+      {
+        "q": "What is 12 + 34?",
+        "a": "46"
+      },
+      {
+        "q": "What is 25 + 63?",
+        "a": "88"
+      },
+      {
+        "q": "What is 81 + 17?",
+        "a": "98"
+      }
+    ]
+  },
+  "json_generation": {
+    "shots": [
+      {
+        "q": "Please output JSON code.\n\nTask: Create a simple user profile.\n\nFeature Requirements:\n1. Field 'username' is a string.\n2. Field 'age' is an integer.\n3. Field 'active' is a boolean.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\n{\"username\": \"jdoe\", \"age\": 30, \"active\": true}\n<|END_CODE|>"
+      },
+      {
+        "q": "Please output JSON code.\n\nTask: Define a book record.\n\nFeature Requirements:\n1. Field 'title' is a string.\n2. Field 'author' is a string.\n3. Field 'pages' is an integer.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\n{\"title\": \"The Great Gatsby\", \"author\": \"F. Scott Fitzgerald\", \"pages\": 208}\n<|END_CODE|>"
+      },
+      {
+        "q": "Please output JSON code.\n\nTask: Define a product listing.\n\nFeature Requirements:\n1. Field 'name' is a string.\n2. Field 'price' is a number.\n3. Field 'available' is a boolean.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\n{\"name\": \"Laptop\", \"price\": 999.99, \"available\": true}\n<|END_CODE|>"
+      }
+    ]
+  },
+  "csv_generation": {
+    "shots": [
+      {
+        "q": "Please output CSV code.\n\nTask: Create a table of two countries with their capitals.\n\nFeature Requirements:\n1. Header row: country, capital, population.\n2. Include exactly two rows.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\ncountry,capital,population\nFrance,Paris,67000000\nJapan,Tokyo,126000000\n<|END_CODE|>"
+      },
+      {
+        "q": "Please output CSV code.\n\nTask: Create a product list with prices.\n\nFeature Requirements:\n1. Header row: product, price, in_stock.\n2. Include exactly two rows.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\nproduct,price,in_stock\nLaptop,999,true\nMouse,25,true\n<|END_CODE|>"
+      },
+      {
+        "q": "Please output CSV code.\n\nTask: Create a student grade list.\n\nFeature Requirements:\n1. Header row: student, grade, passed.\n2. Include exactly two rows.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\nstudent,grade,passed\nAlice,A,true\nBob,C,true\n<|END_CODE|>"
+      }
+    ]
+  },
+  "yaml_generation": {
+    "shots": [
+      {
+        "q": "Please output YAML code.\n\nTask: Define a simple server configuration.\n\nFeature Requirements:\n1. Key 'host' is a string.\n2. Key 'port' is an integer.\n3. Key 'ssl' is a boolean.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\nhost: localhost\nport: 8080\nssl: false\n<|END_CODE|>"
+      },
+      {
+        "q": "Please output YAML code.\n\nTask: Describe a person's contact information.\n\nFeature Requirements:\n1. Key 'name' is a string.\n2. Key 'email' is a string.\n3. Key 'phone' is a string.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\nname: Alice Johnson\nemail: alice@example.com\nphone: 555-0100\n<|END_CODE|>"
+      },
+      {
+        "q": "Please output YAML code.\n\nTask: Define a database connection.\n\nFeature Requirements:\n1. Key 'host' is a string.\n2. Key 'port' is an integer.\n3. Key 'name' is a string.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\nhost: db.example.com\nport: 5432\nname: production\n<|END_CODE|>"
+      }
+    ]
+  },
+  "xml_generation": {
+    "shots": [
+      {
+        "q": "Please output XML code.\n\nTask: Create an XML record for a single employee.\n\nFeature Requirements:\n1. Root element is <employee>.\n2. Child elements: <name>, <department>, <salary>.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\n<employee>\n  <name>John Doe</name>\n  <department>Engineering</department>\n  <salary>90000</salary>\n</employee>\n<|END_CODE|>"
+      },
+      {
+        "q": "Please output XML code.\n\nTask: Represent a product with its details.\n\nFeature Requirements:\n1. Root element is <product>.\n2. Child elements: <name>, <price>, <category>.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\n<product>\n  <name>Laptop</name>\n  <price>999</price>\n  <category>Electronics</category>\n</product>\n<|END_CODE|>"
+      },
+      {
+        "q": "Please output XML code.\n\nTask: Create an XML record for a book.\n\nFeature Requirements:\n1. Root element is <book>.\n2. Child elements: <title>, <author>, <year>.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\n<book>\n  <title>Clean Code</title>\n  <author>Robert C. Martin</author>\n  <year>2008</year>\n</book>\n<|END_CODE|>"
+      }
+    ]
+  },
+  "markdown_table": {
+    "shots": [
+      {
+        "q": "Please output Markdown.\n\nTask: Create a comparison table of two web frameworks.\n\nFeature Requirements:\n1. Columns: Framework, Language, Stars.\n2. Exactly two data rows.\n3. Include a separator row.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\n| Framework | Language | Stars |\n|-----------|----------|-------|\n| Django | Python | 75000 |\n| Rails | Ruby | 53000 |\n<|END_CODE|>"
+      },
+      {
+        "q": "Please output Markdown.\n\nTask: Create a table of programming languages and their creators.\n\nFeature Requirements:\n1. Columns: Language, Creator, Year.\n2. Exactly three data rows.\n3. Include a separator row.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\n| Language | Creator | Year |\n|----------|---------|------|\n| Python | Guido van Rossum | 1991 |\n| Java | James Gosling | 1995 |\n| Rust | Graydon Hoare | 2010 |\n<|END_CODE|>"
+      },
+      {
+        "q": "Please output Markdown.\n\nTask: Create a table of cloud providers and their storage services.\n\nFeature Requirements:\n1. Columns: Provider, Service, Free Tier.\n2. Exactly two data rows.\n3. Include a separator row.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\n| Provider | Service | Free Tier |\n|----------|---------|----------|\n| AWS | S3 | 5 GB |\n| GCP | Cloud Storage | 5 GB |\n<|END_CODE|>"
+      }
+    ]
+  },
+  "json_to_csv": {
+    "shots": [
+      {
+        "q": "Please convert the following JSON to CSV.\n\nInput:\n<code>\n[{\"name\": \"Alice\", \"score\": 95}, {\"name\": \"Bob\", \"score\": 87}]\n</code>\n\nFeature Requirements:\n1. Header row: name, score.\n2. Each JSON object becomes one CSV row.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\nname,score\nAlice,95\nBob,87\n<|END_CODE|>"
+      },
+      {
+        "q": "Please convert the following JSON to CSV.\n\nInput:\n<code>\n[{\"city\": \"Paris\", \"country\": \"France\"}, {\"city\": \"Tokyo\", \"country\": \"Japan\"}]\n</code>\n\nFeature Requirements:\n1. Header row: city, country.\n2. Each JSON object becomes one CSV row.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\ncity,country\nParis,France\nTokyo,Japan\n<|END_CODE|>"
+      },
+      {
+        "q": "Please convert the following JSON to CSV.\n\nInput:\n<code>\n[{\"language\": \"Python\", \"year\": 1991}, {\"language\": \"Java\", \"year\": 1995}]\n</code>\n\nFeature Requirements:\n1. Header row: language, year.\n2. Each JSON object becomes one CSV row.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\nlanguage,year\nPython,1991\nJava,1995\n<|END_CODE|>"
+      }
+    ]
+  },
+  "csv_to_json": {
+    "shots": [
+      {
+        "q": "Please convert the following CSV to JSON.\n\nInput:\n<code>\nname,age\nAlice,30\nBob,25\n</code>\n\nFeature Requirements:\n1. Output is a JSON array of objects.\n2. Each CSV row becomes one JSON object.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\n[{\"name\": \"Alice\", \"age\": 30}, {\"name\": \"Bob\", \"age\": 25}]\n<|END_CODE|>"
+      },
+      {
+        "q": "Please convert the following CSV to JSON.\n\nInput:\n<code>\nproduct,price\nLaptop,999\nMouse,25\n</code>\n\nFeature Requirements:\n1. Output is a JSON array of objects.\n2. price values are integers.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\n[{\"product\": \"Laptop\", \"price\": 999}, {\"product\": \"Mouse\", \"price\": 25}]\n<|END_CODE|>"
+      },
+      {
+        "q": "Please convert the following CSV to JSON.\n\nInput:\n<code>\ncity,country\nParis,France\nTokyo,Japan\n</code>\n\nFeature Requirements:\n1. Output is a JSON array of objects.\n2. Each CSV row becomes one JSON object.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\n[{\"city\": \"Paris\", \"country\": \"France\"}, {\"city\": \"Tokyo\", \"country\": \"Japan\"}]\n<|END_CODE|>"
+      }
+    ]
+  },
+  "json_to_yaml": {
+    "shots": [
+      {
+        "q": "Please convert the following JSON to YAML.\n\nInput:\n<code>\n{\"name\": \"Alice\", \"age\": 30, \"active\": true}\n</code>\n\nFeature Requirements:\n1. All JSON keys appear as YAML keys.\n2. Data types are preserved (integers stay integers, booleans stay booleans).\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\nname: Alice\nage: 30\nactive: true\n<|END_CODE|>"
+      },
+      {
+        "q": "Please convert the following JSON to YAML.\n\nInput:\n<code>\n{\"host\": \"localhost\", \"port\": 5432, \"database\": \"mydb\"}\n</code>\n\nFeature Requirements:\n1. All JSON keys appear as YAML keys.\n2. port is an integer.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\nhost: localhost\nport: 5432\ndatabase: mydb\n<|END_CODE|>"
+      },
+      {
+        "q": "Please convert the following JSON to YAML.\n\nInput:\n<code>\n{\"title\": \"Clean Code\", \"author\": \"Robert Martin\", \"pages\": 431}\n</code>\n\nFeature Requirements:\n1. All JSON keys appear as YAML keys.\n2. pages is an integer.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\ntitle: Clean Code\nauthor: Robert Martin\npages: 431\n<|END_CODE|>"
+      }
+    ]
+  }
+}

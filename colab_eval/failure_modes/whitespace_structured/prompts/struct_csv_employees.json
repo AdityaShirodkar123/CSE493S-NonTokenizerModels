@@ -1,0 +1,6 @@
+{
+  "name": "struct_csv_books",
+  "sub_type": "csv_generation",
+  "query": "Please output CSV code.\n\nTask: Create a library book inventory.\n\nFeature Requirements:\n1. Header row must contain exactly: isbn, title, author, year, genre\n2. Include exactly three books.\n3. year values are four-digit integers.\n4. genre is one of: Fiction, Non-Fiction, Science, History.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+  "expected": "[\"isbn\", \"title\", \"author\", \"year\", \"genre\"]"
+}

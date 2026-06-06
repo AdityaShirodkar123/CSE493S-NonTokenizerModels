@@ -1,0 +1,1 @@
+{"name": "substitute_transformer_o", "sub_type": "substitute", "query": "Replace the letter \"o\" in the word \"transformer\" with the letter \"i\".", "expected": "transfirmer"}

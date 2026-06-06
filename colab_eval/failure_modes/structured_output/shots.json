@@ -1,0 +1,50 @@
+{
+  "html_generation": {
+    "shots": [
+      {
+        "q": "Please output HTML code.\n\nTask: Create a simple contact card.\n\nFeature Requirements:\n1. A div with class 'contact-card'.\n2. An h2 element with the person's name 'Jane Doe'.\n3. A p element with class 'contact-email' containing 'jane@example.com'.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\n<div class=\"contact-card\">\n  <h2>Jane Doe</h2>\n  <p class=\"contact-email\">jane@example.com</p>\n</div>\n<|END_CODE|>"
+      },
+      {
+        "q": "Please output HTML code.\n\nTask: Create a status badge.\n\nFeature Requirements:\n1. A span element with class 'badge'.\n2. An additional class 'badge-success'.\n3. The text content is 'Active'.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\n<span class=\"badge badge-success\">Active</span>\n<|END_CODE|>"
+      },
+      {
+        "q": "Please output HTML code.\n\nTask: Create a simple navigation bar.\n\nFeature Requirements:\n1. A nav element with class 'navbar'.\n2. An unordered list with class 'nav-links'.\n3. Three list items: 'Home', 'About', 'Contact'.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\n<nav class=\"navbar\">\n  <ul class=\"nav-links\">\n    <li>Home</li>\n    <li>About</li>\n    <li>Contact</li>\n  </ul>\n</nav>\n<|END_CODE|>"
+      }
+    ]
+  },
+  "angular_template": {
+    "shots": [
+      {
+        "q": "Please output Angular component code.\n\nTask: Create a simple greeting component.\n\nFeature Requirements:\n1. @Component decorator with selector 'app-greeting'.\n2. Inline template with an h1 tag displaying 'Hello World'.\n3. Inline styles array.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\n@Component({\n  selector: 'app-greeting',\n  template: `<h1>Hello World</h1>`,\n  styles: [`h1 { color: blue; }`]\n})\nexport class GreetingComponent {}\n<|END_CODE|>"
+      },
+      {
+        "q": "Please output Angular component code.\n\nTask: Create a counter component.\n\nFeature Requirements:\n1. @Component decorator with selector 'app-counter'.\n2. Inline template with a button and span showing count.\n3. A count property initialized to 0.\n4. An increment() method.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\n@Component({\n  selector: 'app-counter',\n  template: `<button (click)=\"increment()\">+</button> <span>{{count}}</span>`\n})\nexport class CounterComponent {\n  count = 0;\n  increment() { this.count++; }\n}\n<|END_CODE|>"
+      },
+      {
+        "q": "Please output Angular component code.\n\nTask: Create a toggle component.\n\nFeature Requirements:\n1. @Component decorator with selector 'app-toggle'.\n2. Inline template with a button that shows 'ON' or 'OFF' based on isOn.\n3. A isOn property initialized to false.\n4. A toggle() method.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\n@Component({\n  selector: 'app-toggle',\n  template: `<button (click)=\"toggle()\">{{isOn ? 'ON' : 'OFF'}}</button>`\n})\nexport class ToggleComponent {\n  isOn = false;\n  toggle() { this.isOn = !this.isOn; }\n}\n<|END_CODE|>"
+      }
+    ]
+  },
+  "html_conversion": {
+    "shots": [
+      {
+        "q": "Please convert the following JSON to an HTML table.\n\nInput:\n<code>\n[{\"name\": \"Alice\", \"role\": \"Engineer\"}, {\"name\": \"Bob\", \"role\": \"Designer\"}]\n</code>\n\nFeature Requirements:\n1. A table element with thead and tbody.\n2. Header row contains: name, role.\n3. Each JSON object is a tr in tbody.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\n<table>\n  <thead><tr><th>name</th><th>role</th></tr></thead>\n  <tbody>\n    <tr><td>Alice</td><td>Engineer</td></tr>\n    <tr><td>Bob</td><td>Designer</td></tr>\n  </tbody>\n</table>\n<|END_CODE|>"
+      },
+      {
+        "q": "Please convert the following CSV to an HTML list.\n\nInput:\n<code>\nitem\nApples\nBananas\nCherries\n</code>\n\nFeature Requirements:\n1. A ul element.\n2. Each CSV row after the header is an li element.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\n<ul>\n  <li>Apples</li>\n  <li>Bananas</li>\n  <li>Cherries</li>\n</ul>\n<|END_CODE|>"
+      },
+      {
+        "q": "Please convert the following JSON to an HTML definition list.\n\nInput:\n<code>\n{\"language\": \"Python\", \"creator\": \"Guido van Rossum\", \"year\": 1991}\n</code>\n\nFeature Requirements:\n1. A dl element.\n2. Each JSON key is a dt element.\n3. Each JSON value is a dd element.\n\nIMPORTANT: Wrap your output in <|BEGIN_CODE|> and <|END_CODE|> delimiters. No other text.",
+        "a": "<|BEGIN_CODE|>\n<dl>\n  <dt>language</dt><dd>Python</dd>\n  <dt>creator</dt><dd>Guido van Rossum</dd>\n  <dt>year</dt><dd>1991</dd>\n</dl>\n<|END_CODE|>"
+      }
+    ]
+  }
+}

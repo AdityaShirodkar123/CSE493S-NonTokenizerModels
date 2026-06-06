@@ -1,0 +1,1 @@
+{"name": "substitute_restaurant_a", "sub_type": "substitute", "query": "Replace the letter \"a\" in the word \"restaurant\" with the letter \"o\".", "expected": "restoront"}

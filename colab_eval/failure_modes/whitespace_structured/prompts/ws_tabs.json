@@ -1,0 +1,1 @@
+{"name": "ws_tabs", "sub_type": "whitespace", "query": "What is\t93\t+\t47?", "clean_query": "What is 93 + 47?", "expected": "140"}

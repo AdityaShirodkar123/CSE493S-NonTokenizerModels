@@ -1,0 +1,1 @@
+{"name": "contains_sphinx_a", "sub_type": "contains", "query": "Does the word \"sphinx\" contain the character \"a\"? Answer Yes or No.", "expected": "No"}
